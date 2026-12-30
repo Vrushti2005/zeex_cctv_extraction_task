@@ -1,0 +1,16 @@
+{
+  "object_detection": {
+    "model": "yolo11n.pt",
+    "confidence_threshold": 0.25,
+    "frame_sampling_interval": 1
+  },
+  "motion_detection": {
+    "algorithm": "MOG2",
+    "motion_threshold": 0.01
+  },
+  "event_processing": {
+    "merge_gap_seconds": 3,
+    "pre_event_buffer_seconds": 2,
+    "post_event_buffer_seconds": 3
+  }
+}
