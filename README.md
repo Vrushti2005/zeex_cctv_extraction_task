@@ -145,4 +145,33 @@ zeex_cctv_extraction_task/
     └── limitations.md
 ```
 
+## Installation and Execution
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Vrushti2005/zeex_cctv_extraction_task.git
+cd zeex_cctv_extraction_task
+```
+
+### 2. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+FFmpeg must also be installed and available in the system PATH.
+
+### 3. Run the Notebook
+
+Open the notebook:
+
+`notebooks/CCTV_Event_Recording.ipynb`
+
+The notebook is designed to run in Google Colab. Upload the input CCTV video when prompted and execute the cells sequentially.
+
+### 4. View the Outputs
+
+After processing, the notebook generates the extracted event video, event timestamps, and storage comparison reports.
+
 
