@@ -4,7 +4,6 @@ An AI-powered video processing system that identifies meaningful activity in CCT
 
 ## Project Overview
 
-This project was developed as part of the **Zeex AI Computer Vision / Edge AI Internship Task**.
 
 Traditional CCTV systems continuously record footage, including long periods of inactivity. This project combines object detection and motion detection to identify active intervals and retain only relevant video segments.
 
